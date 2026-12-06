@@ -4,7 +4,7 @@ Travaux pratiques réalisés dans le cadre du Master 1 Fouille de données et In
 Ils montrent comment interroger une base orientée documents (MongoDB) depuis Python, et une base orientée graphes (Neo4j) avec le langage Cypher.
 
 ## 1. MongoDB : analyse d'une base mondiale d'aéroports
-📓 [`mongodb/aeroports_pymongo.ipynb`](mongodb/aeroports_pymongo.ipynb)
+📓 [`aeroports_pymongo.ipynb`](aeroports_pymongo.ipynb)
 
 - Connexion à MongoDB depuis Python (`pymongo`) et mise en tableau avec `pandas`
 - Filtres, projections, tris et pipelines d'agrégation (`$match`, `$group`, `$sort`)
@@ -18,7 +18,7 @@ Ils montrent comment interroger une base orientée documents (MongoDB) depuis Py
 Données : jeu public [OurAirports](https://ourairports.com/data/) (fichier `airports.json` non inclus ici à cause de sa taille).
 
 ## 2. Neo4j : graphe de la musique burkinabè
-🕸️ [`neo4j/01_creation_graphe.cypher`](neo4j/01_creation_graphe.cypher) · [`neo4j/02_requetes.cypher`](neo4j/02_requetes.cypher)
+🕸️ [`01_creation_graphe.cypher`](01_creation_graphe.cypher) · [`02_requetes.cypher`](02_requetes.cypher)
 
 - Modélisation en graphe : nœuds `Artiste`, `Groupe`, `Prix` et relations `MEMBRE`, `LAUREAT`
 - Requêtes Cypher : filtres, motifs de relations, agrégations (`count`, `collect`), calculs de dates (âge, durée de carrière)
